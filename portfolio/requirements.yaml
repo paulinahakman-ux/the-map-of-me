@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "For elegant scroll reveal animations and smooth page transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging Tailwind CSS classes"
+
+images: []
+
+notes:
+  - Pure static frontend portfolio
+  - Uses framer-motion for scroll-triggered animations
+  - User-provided artwork serves as main imagery

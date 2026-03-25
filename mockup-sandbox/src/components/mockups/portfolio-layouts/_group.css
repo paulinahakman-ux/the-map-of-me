@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap');
+
+:root {
+  --navy: #0f2744;
+  --ocean: #1e4d8c;
+  --sky: #3d7abf;
+  --light: #dbeafe;
+  --ink: #1a1a2e;
+}
